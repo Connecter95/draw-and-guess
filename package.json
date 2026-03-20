@@ -1,0 +1,19 @@
+{
+  "name": "draw-and-guess-game",
+  "version": "1.0.0",
+  "description": "Multiplayer drawing and guessing game with room codes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "socket.io",
+    "drawing"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
